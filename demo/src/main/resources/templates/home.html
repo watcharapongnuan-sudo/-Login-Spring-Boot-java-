@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8" />
+<title>Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+body{font-family:sans-serif;padding:24px}
+a{color:#2563eb}
+.wrap{max-width:720px;margin:0 auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>ยินดีต้อนรับ</h1>
+<p>เข้าสู่ระบบสำเร็จ</p>
+<form th:action="@{/logout}" method="post">
+<button type="submit">ออกจากระบบ</button>
+</form>
+</div>
+</body>
+</html>
+
